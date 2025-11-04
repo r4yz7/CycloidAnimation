@@ -1,0 +1,93 @@
+# Visual Studio build folders
+Debug/
+Release/
+x64/
+x86/
+ARM/
+ARM64/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+
+# Visual Studio cache
+.vs/
+*.VC.db
+*.VC.VC.opendb
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build results
+*.obj
+*.pdb
+*.pch
+*.idb
+*.ipch
+*.ilk
+*.tlog
+*.log
+*.lastbuildstate
+*.manifest
+*.res
+*.tmp
+*.cachefile
+
+# Compiled libraries
+*.lib
+*.dll
+*.exe
+
+# Generated files
+*.aps
+*.ncb
+*.opendb
+*.sdf
+*.dbmdl
+
+# Backup files
+*~
+*.bak
+*.old
+*.orig
+
+# Packages
+*.nuget/
+packages/
+*.nupkg
+*.snupkg
+
+# Test results
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+
+# Profiling
+*.psess
+*.vsp
+*.vspx
+*.sap
+
+# Other
+*.tlog/
+*.ipdb
+*.iobj
+
+# Temporary
+*.tmp
+*.log
+*.vspscc
+*_i.c
+*_p.c
+*_h.h
+
+# Windows thumbnail cache
+Thumbs.db
+ehthumbs.db
+
+# Crash reports
+*.dmp
